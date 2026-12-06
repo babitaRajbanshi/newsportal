@@ -1,4 +1,4 @@
-<x-frontend-layout>
+<x-frontend-layout title="Home">
 
      <section>
         <div class="container py-8">

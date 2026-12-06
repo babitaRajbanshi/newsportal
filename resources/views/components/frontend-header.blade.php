@@ -3,12 +3,12 @@
     $remaining_categories = $categories->skip(7);
 @endphp
 
-<header>
+<header class="sticky top-0 z-20 bg-white shadow">
     <div class="py-2 flex justify-between items-center container">
         <a href="{{ route('home') }}"><img class="h-10 md:h-20" src="{{ asset('frontend/images/logo.png') }}"
                 alt="Jawaaf Logo"></a>
         <div>
-            <span class="text-sm md:text-xl text-[#6e6a6a]">बुधबार, ०२ मंसिर २०८३</span>
+            <span class="text-sm md:text-xl text-[#6e6a6a]" id="date"></span>
             <img class="w-20 md:w-40" src="{{ asset('frontend/images/line.png') }}" alt="line">
         </div>
     </div>
@@ -16,7 +16,7 @@
     <nav class="bg-(--primary) text-[white] text-xl py-2 md:py-4">
         <div class=" hidden container md:flex justify-between items-center">
             <div class="space-x-6">
-                <a href="{{route('home')}}">गृहपृष्ठ</a>
+                <a href="{{route('home')}}">Home</a>
 
                 @foreach ($limit_categories as $category)
                     <a href="{{route('category', $category->slug)}}">{{ $category->title }}</a>

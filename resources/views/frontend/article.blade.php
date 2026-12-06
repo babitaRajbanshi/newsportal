@@ -1,5 +1,4 @@
-<x-frontend-layout>
-
+<x-frontend-layout title="{{$article->meta_title}}" description="{{$article->meta_description}}" image="{{asset(Storage:url($article->image))}}">
 
     <section class="py-10">
         <div class="container space-y-8">
@@ -24,6 +23,7 @@
                             <a class="block" href="{{$advertise->redirect_link}}" target="_blank">
                             <img src="{{asset(Storage::url($advertise->banner))}}" alt="{{$advertise->company_name}}">
                         </a>
+
                         @endforeach
                     </aside>
 
